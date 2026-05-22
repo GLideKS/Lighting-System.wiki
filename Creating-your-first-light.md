@@ -44,3 +44,19 @@ Now open SRB2 and load Lighting System and your script. With this example, this 
 Nice! we made our first light for our object. But wait! we could make it more interesting. let's modify it a bit.
 
 ```lua
+if not LightObjects then rawset(_G, "LightObjects", {}) end
+
+LightObjects[MT_BLUECRAWLA] = {
+    color = SKINCOLOR_BLUE,
+    flicker = true,
+    floorlight = true
+}
+```
+
+`flicker` will make the corona always flicker (duh!), and `floorlight` will make the object spawn another corona but on the ground and as a splat instead.
+
+In-game:
+
+<img width="320" height="200" alt="srb20025" src="https://github.com/user-attachments/assets/abee159b-21e1-402e-b9fd-dff379fc77e2" />
+
+And that's it! congratulations you've made your first corona for your object.
