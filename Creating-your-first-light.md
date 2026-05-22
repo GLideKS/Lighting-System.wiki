@@ -59,4 +59,4 @@ In-game:
 
 <img width="320" height="200" alt="srb20025" src="https://github.com/user-attachments/assets/abee159b-21e1-402e-b9fd-dff379fc77e2" />
 
-And that's it! congratulations you've made your first corona for your object. You can always take a look in [Vanilla.lua](https://github.com/GLideKS/Lighting-System/blob/main/src/Lua/Definitions/Vanilla.lua) for better references to see how definitios are made.
+And that's it! congratulations you've made your first corona for your object. You can always take a look in [Vanilla.lua](https://github.com/GLideKS/Lighting-System/blob/main/src/Lua/Definitions/Vanilla.lua) for better references to see how definitions are made.
