@@ -35,7 +35,7 @@ LightObjects[MT_BLUECRAWLA] = {
 
 For example, `scale` and `alpha` has by default FRACUNIT or `FU` in short, so I don't need to write it up in the table.
 
-See usage and more in List of available fields.
+[See usage and more in List of available fields](https://github.com/GLideKS/Lighting-System/wiki/List-of-available-fields)
 
 Now open SRB2 and load Lighting System and your script. With this example, this is how it looks in game:
 
