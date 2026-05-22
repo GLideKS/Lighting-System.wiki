@@ -33,7 +33,7 @@ LightObjects[MT_BLUECRAWLA] = {
 
 `color`, `scale`, and `alpha` are fields available to use for Lighting System, and lets you specify visual properties for the corona. However, writing some of these values are not mandatory since Lighting System fields has default values.
 
-For example, `scale` and `alpha` has by default `FU`, so I don't need to write it up in the table.
+For example, `scale` and `alpha` has by default FRACUNIT or `FU` in short, so I don't need to write it up in the table.
 
 See usage and more in List of available fields.
 
