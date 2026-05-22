@@ -1,4 +1,4 @@
-Before starting, you'll require **at least basic lua knowledge** do follow these steps, please reffer to [Lua (SRB2 Wiki)](https://wiki.srb2.org/wiki/Lua) in order to learn about this programming language and SRB2's functions and features.
+Before starting, you'll require **at least basic lua knowledge** to follow these steps, please reffer to [Lua (SRB2 Wiki)](https://wiki.srb2.org/wiki/Lua) in order to learn about this programming language and SRB2's functions and features.
 
 _However, feel free to copy any code shown here and give it some trial and error._
 
