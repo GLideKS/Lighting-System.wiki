@@ -10,8 +10,37 @@ Make a blank lua script file, it could be inside your addon or just standalone.
 
 To define and register an object to make it have a corona, we're using a table named `LightObjects` which tells Lighting System which objects will gonna have a corona.
 
-We must make sure this table exists globally first, so in your first line of your script should have the following code:
+We must make sure this table exists globally first, so in your first line of your script must have the following code:
 
 ```lua
 if not LightObjects then rawset(_G, "LightObjects", {}) end
 ```
+# Defining the object
+
+Your object must exists first. In case to apply it to a custom object and want to create one, please refer to [Custom Object Tutorial](https://wiki.srb2.org/wiki/Custom_Object_tutorial/Basic_knowledge) in order on how to make your custom object.
+
+For this example, we're giving a corona for `MT_BLUECRAWLA` (Blue Crawla). This is a basic usage of how the definition looks like:
+
+```lua
+if not LightObjects then rawset(_G, "LightObjects", {}) end
+
+LightObjects[MT_BLUECRAWLA] = {
+    color = SKINCOLOR_BLUE,
+    scale = FU,
+    alpha = FU
+}
+```
+
+`color`, `scale`, and `alpha` are fields available to use for Lighting System, and lets you specify visual properties for the corona. However, writing some of these values are not mandatory since Lighting System fields has default values.
+
+For example, `scale` and `alpha` has by default `FU`, so I don't need to write it up in the table.
+
+See usage and more in List of available fields.
+
+Now open SRB2 and load Lighting System and your script. With this example, this is how it looks in game:
+
+<img width="320" height="200" alt="crawla1" src="https://github.com/user-attachments/assets/2b63b887-4a3a-4cd8-9277-aed7e51d6b0b" />
+
+Nice! we made our first light for our object. But wait! we could make it more interesting. let's modify it a bit.
+
+```lua
