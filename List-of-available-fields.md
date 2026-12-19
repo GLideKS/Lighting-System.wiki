@@ -23,3 +23,9 @@ LightObjects[MT_BLUECRAWLA] = {
 | zoffset         | `int number`                                      | Adjusts the corona’s vertical offset (`spriteyoffset`) from its origin. The origin is the top of the object by default; if `centered_offset` is enabled, the origin is the object’s center.                                                                                                                           | 0                            |
 | centered_offset | `boolean`                                         | Sets the corona’s offset origin at the object’s center instead of its top.                                                                                                                                                                                                                                           | false                        |
 | fullbright | `boolean` | Makes the object always have full brightress. | false |
+| follow_spriteoffsets | `boolean` | If true, makes the corona also follow sprite x/y offsets of the object. | false |
+| color_alt | `int skincolor` or `string translation` |  Overrides the default color with a SKINCOLOR_ constant or translation when color field is not set or not found. | nil |
+| color_default_translation | `boolean` | If true, the corona will also search for mo.translation from the object as the default corona color if color field is not set. | false |
+| thinker | `function(mobj_t [corona], mobj_t [object])` | Adds a thinker for the corona if you want to set up specific properties on specific scenarios. Colored Rings support and Super Player Corona are adapted for this change. | nil |
+| func_spawn | `function(mobj_t [corona], mobj_t [object])` | Same as thinker field but for corona spawn. | nil |
+| invisible_hide | `boolean` | If true, the corona hides itself if the object is not visible via sprite `SPR_NULL`, `mobj.alpha == 0`, or has the `MF2_DONTDRAW` flag. | false |
